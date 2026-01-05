@@ -1,0 +1,151 @@
+Case_ID,Customer_Type,Region,Priority,Process_Step,Department,Event_Timestamp,Duration_Hours,Status,SLA_Breach_Flag,Delay_Reason,SLA_Hours,Resource_Count,Entry_Mode
+ORD0001,Retail,East,High,Order Received,Sales,21-01-2025 00:00,4,Completed,0,None,4,5,Online
+ORD0001,Retail,East,High,Processing,Operations,21-01-2025 04:00,10,Completed,0,None,3,1,Online
+ORD0001,Retail,East,High,Quality Check,QA,21-01-2025 14:00,4,Completed,0,None,3,5,Online
+ORD0001,Retail,East,High,Packaging,Warehouse,21-01-2025 18:00,9,Completed,0,None,10,5,Manual
+ORD0001,Retail,East,High,Dispatched,Logistics,22-01-2025 03:00,1,Delayed,0,None,5,4,Manual
+ORD0002,Retail,East,High,Order Received,Sales,09-01-2025 00:00,2,Completed,0,None,4,3,Manual
+ORD0002,Retail,East,High,Processing,Operations,09-01-2025 02:00,10,Completed,0,None,3,4,Online
+ORD0002,Retail,East,High,Quality Check,QA,09-01-2025 12:00,7,Completed,0,None,7,5,Manual
+ORD0002,Retail,East,High,Packaging,Warehouse,09-01-2025 19:00,10,Completed,0,None,4,1,Online
+ORD0002,Retail,East,High,Dispatched,Logistics,10-01-2025 05:00,5,Delayed,0,None,6,1,Manual
+ORD0003,Corporate,South,Medium,Order Received,Sales,09-01-2025 00:00,6,Completed,0,None,7,1,Online
+ORD0003,Corporate,South,Medium,Processing,Operations,09-01-2025 06:00,9,Delayed,1,Resource Shortage,10,4,Manual
+ORD0003,Corporate,South,Medium,Quality Check,QA,09-01-2025 15:00,9,Completed,0,None,8,1,Online
+ORD0003,Corporate,South,Medium,Packaging,Warehouse,10-01-2025 00:00,1,Delayed,0,None,9,3,Online
+ORD0003,Corporate,South,Medium,Dispatched,Logistics,10-01-2025 01:00,4,Delayed,0,None,8,2,Manual
+ORD0004,Corporate,South,Low,Order Received,Sales,13-01-2025 00:00,5,Completed,0,None,7,5,Manual
+ORD0004,Corporate,South,Low,Processing,Operations,13-01-2025 05:00,10,Completed,0,None,6,2,Manual
+ORD0004,Corporate,South,Low,Quality Check,QA,13-01-2025 15:00,2,Delayed,0,None,4,2,Online
+ORD0004,Corporate,South,Low,Packaging,Warehouse,13-01-2025 17:00,7,Completed,0,None,9,4,Manual
+ORD0004,Corporate,South,Low,Dispatched,Logistics,14-01-2025 00:00,9,Completed,0,None,3,1,Manual
+ORD0005,Retail,East,Medium,Order Received,Sales,21-01-2025 00:00,7,Completed,0,None,3,3,Online
+ORD0005,Retail,East,Medium,Processing,Operations,21-01-2025 07:00,9,Delayed,1,Quality Issue,6,2,Manual
+ORD0005,Retail,East,Medium,Quality Check,QA,21-01-2025 16:00,3,Completed,0,None,3,5,Manual
+ORD0005,Retail,East,Medium,Packaging,Warehouse,21-01-2025 19:00,8,Completed,0,None,8,3,Online
+ORD0005,Retail,East,Medium,Dispatched,Logistics,22-01-2025 03:00,1,Completed,0,None,4,1,Manual
+ORD0006,Retail,South,Low,Order Received,Sales,03-01-2025 00:00,8,Delayed,1,Resource Shortage,7,5,Manual
+ORD0006,Retail,South,Low,Processing,Operations,03-01-2025 08:00,4,Delayed,0,None,6,3,Manual
+ORD0006,Retail,South,Low,Quality Check,QA,03-01-2025 12:00,6,Completed,0,None,10,1,Online
+ORD0006,Retail,South,Low,Packaging,Warehouse,03-01-2025 18:00,4,Completed,0,None,3,5,Online
+ORD0006,Retail,South,Low,Dispatched,Logistics,03-01-2025 22:00,10,Completed,0,None,4,1,Online
+ORD0007,Corporate,North,High,Order Received,Sales,03-01-2025 00:00,9,Completed,0,None,10,2,Online
+ORD0007,Corporate,North,High,Processing,Operations,03-01-2025 09:00,10,Completed,0,None,6,4,Manual
+ORD0007,Corporate,North,High,Quality Check,QA,03-01-2025 19:00,4,Completed,0,None,9,3,Manual
+ORD0007,Corporate,North,High,Packaging,Warehouse,03-01-2025 23:00,7,Completed,0,None,3,1,Online
+ORD0007,Corporate,North,High,Dispatched,Logistics,04-01-2025 06:00,7,Delayed,1,System Delay,6,2,Online
+ORD0008,Retail,West,Medium,Order Received,Sales,18-01-2025 00:00,3,Completed,0,None,6,1,Manual
+ORD0008,Retail,West,Medium,Processing,Operations,18-01-2025 03:00,9,Completed,0,None,3,1,Online
+ORD0008,Retail,West,Medium,Quality Check,QA,18-01-2025 12:00,3,Completed,0,None,10,2,Manual
+ORD0008,Retail,West,Medium,Packaging,Warehouse,18-01-2025 15:00,1,Completed,0,None,3,4,Manual
+ORD0008,Retail,West,Medium,Dispatched,Logistics,18-01-2025 16:00,8,Completed,0,None,10,2,Online
+ORD0009,Retail,North,High,Order Received,Sales,10-01-2025 00:00,6,Completed,0,None,10,5,Online
+ORD0009,Retail,North,High,Processing,Operations,10-01-2025 06:00,1,Delayed,0,None,4,2,Online
+ORD0009,Retail,North,High,Quality Check,QA,10-01-2025 07:00,10,Completed,0,None,6,4,Online
+ORD0009,Retail,North,High,Packaging,Warehouse,10-01-2025 17:00,10,Completed,0,None,3,5,Online
+ORD0009,Retail,North,High,Dispatched,Logistics,11-01-2025 03:00,7,Completed,0,None,8,3,Online
+ORD0010,Corporate,West,High,Order Received,Sales,11-01-2025 00:00,3,Completed,0,None,7,4,Manual
+ORD0010,Corporate,West,High,Processing,Operations,11-01-2025 03:00,2,Completed,0,None,4,1,Online
+ORD0010,Corporate,West,High,Quality Check,QA,11-01-2025 05:00,9,Completed,0,None,8,1,Online
+ORD0010,Corporate,West,High,Packaging,Warehouse,11-01-2025 14:00,6,Completed,0,None,10,5,Manual
+ORD0010,Corporate,West,High,Dispatched,Logistics,11-01-2025 20:00,10,Delayed,1,None,3,5,Manual
+ORD0011,Corporate,North,High,Order Received,Sales,04-01-2025 00:00,2,Delayed,0,None,5,3,Manual
+ORD0011,Corporate,North,High,Processing,Operations,04-01-2025 02:00,10,Completed,0,None,8,2,Manual
+ORD0011,Corporate,North,High,Quality Check,QA,04-01-2025 12:00,9,Completed,0,None,3,1,Manual
+ORD0011,Corporate,North,High,Packaging,Warehouse,04-01-2025 21:00,5,Completed,0,None,8,2,Manual
+ORD0011,Corporate,North,High,Dispatched,Logistics,05-01-2025 02:00,3,Delayed,0,None,9,5,Online
+ORD0012,Retail,North,High,Order Received,Sales,04-01-2025 00:00,6,Completed,0,None,5,4,Online
+ORD0012,Retail,North,High,Processing,Operations,04-01-2025 06:00,1,Completed,0,None,3,3,Online
+ORD0012,Retail,North,High,Quality Check,QA,04-01-2025 07:00,4,Completed,0,None,8,5,Manual
+ORD0012,Retail,North,High,Packaging,Warehouse,04-01-2025 11:00,10,Delayed,1,Resource Shortage,5,2,Manual
+ORD0012,Retail,North,High,Dispatched,Logistics,04-01-2025 21:00,1,Completed,0,None,8,4,Online
+ORD0013,Retail,West,High,Order Received,Sales,09-01-2025 00:00,1,Delayed,0,None,6,2,Manual
+ORD0013,Retail,West,High,Processing,Operations,09-01-2025 01:00,6,Completed,0,None,6,2,Online
+ORD0013,Retail,West,High,Quality Check,QA,09-01-2025 07:00,4,Completed,0,None,7,1,Manual
+ORD0013,Retail,West,High,Packaging,Warehouse,09-01-2025 11:00,6,Completed,0,None,9,5,Manual
+ORD0013,Retail,West,High,Dispatched,Logistics,09-01-2025 17:00,1,Completed,0,None,7,2,Manual
+ORD0014,Corporate,East,High,Order Received,Sales,02-01-2025 00:00,6,Completed,0,None,4,4,Online
+ORD0014,Corporate,East,High,Processing,Operations,02-01-2025 06:00,5,Completed,0,None,9,1,Online
+ORD0014,Corporate,East,High,Quality Check,QA,02-01-2025 11:00,6,Completed,0,None,8,5,Manual
+ORD0014,Corporate,East,High,Packaging,Warehouse,02-01-2025 17:00,2,Delayed,0,None,7,5,Manual
+ORD0014,Corporate,East,High,Dispatched,Logistics,02-01-2025 19:00,7,Completed,0,None,7,5,Online
+ORD0015,Corporate,South,Medium,Order Received,Sales,07-01-2025 00:00,10,Completed,0,None,9,5,Online
+ORD0015,Corporate,South,Medium,Processing,Operations,07-01-2025 10:00,5,Completed,0,None,9,5,Manual
+ORD0015,Corporate,South,Medium,Quality Check,QA,07-01-2025 15:00,8,Completed,0,None,6,5,Manual
+ORD0015,Corporate,South,Medium,Packaging,Warehouse,07-01-2025 23:00,3,Completed,0,None,7,5,Manual
+ORD0015,Corporate,South,Medium,Dispatched,Logistics,08-01-2025 02:00,2,Delayed,0,None,6,3,Online
+ORD0016,Retail,North,High,Order Received,Sales,07-01-2025 00:00,4,Delayed,0,None,4,4,Manual
+ORD0016,Retail,North,High,Processing,Operations,07-01-2025 04:00,10,Completed,0,None,9,4,Manual
+ORD0016,Retail,North,High,Quality Check,QA,07-01-2025 14:00,4,Completed,0,None,3,1,Manual
+ORD0016,Retail,North,High,Packaging,Warehouse,07-01-2025 18:00,4,Completed,0,None,10,1,Online
+ORD0016,Retail,North,High,Dispatched,Logistics,07-01-2025 22:00,2,Completed,0,None,10,5,Manual
+ORD0017,Corporate,West,Low,Order Received,Sales,15-01-2025 00:00,3,Delayed,0,None,10,4,Manual
+ORD0017,Corporate,West,Low,Processing,Operations,15-01-2025 03:00,4,Delayed,0,None,7,5,Manual
+ORD0017,Corporate,West,Low,Quality Check,QA,15-01-2025 07:00,4,Completed,0,None,4,3,Online
+ORD0017,Corporate,West,Low,Packaging,Warehouse,15-01-2025 11:00,5,Completed,0,None,4,2,Online
+ORD0017,Corporate,West,Low,Dispatched,Logistics,15-01-2025 16:00,4,Completed,0,None,5,2,Online
+ORD0018,Corporate,West,Medium,Order Received,Sales,14-01-2025 00:00,7,Completed,0,None,9,4,Online
+ORD0018,Corporate,West,Medium,Processing,Operations,14-01-2025 07:00,10,Completed,0,None,3,3,Manual
+ORD0018,Corporate,West,Medium,Quality Check,QA,14-01-2025 17:00,7,Delayed,1,Transport Delay,6,4,Online
+ORD0018,Corporate,West,Medium,Packaging,Warehouse,15-01-2025 00:00,5,Completed,0,None,3,4,Manual
+ORD0018,Corporate,West,Medium,Dispatched,Logistics,15-01-2025 05:00,7,Delayed,1,Transport Delay,5,5,Online
+ORD0019,Retail,North,Low,Order Received,Sales,13-01-2025 00:00,7,Completed,0,None,10,2,Online
+ORD0019,Retail,North,Low,Processing,Operations,13-01-2025 07:00,5,Completed,0,None,6,4,Manual
+ORD0019,Retail,North,Low,Quality Check,QA,13-01-2025 12:00,6,Delayed,0,None,9,3,Manual
+ORD0019,Retail,North,Low,Packaging,Warehouse,13-01-2025 18:00,5,Delayed,0,None,10,1,Online
+ORD0019,Retail,North,Low,Dispatched,Logistics,13-01-2025 23:00,6,Completed,0,None,4,1,Online
+ORD0020,Retail,South,High,Order Received,Sales,08-01-2025 00:00,4,Completed,0,None,4,5,Online
+ORD0020,Retail,South,High,Processing,Operations,08-01-2025 04:00,8,Completed,0,None,8,2,Online
+ORD0020,Retail,South,High,Quality Check,QA,08-01-2025 12:00,3,Delayed,0,None,4,5,Online
+ORD0020,Retail,South,High,Packaging,Warehouse,08-01-2025 15:00,5,Completed,0,None,9,4,Online
+ORD0020,Retail,South,High,Dispatched,Logistics,08-01-2025 20:00,2,Completed,0,None,6,1,Manual
+ORD0021,Retail,East,High,Order Received,Sales,20-01-2025 00:00,9,Completed,0,None,8,1,Manual
+ORD0021,Retail,East,High,Processing,Operations,20-01-2025 09:00,1,Delayed,0,None,10,1,Manual
+ORD0021,Retail,East,High,Quality Check,QA,20-01-2025 10:00,6,Completed,0,None,10,2,Manual
+ORD0021,Retail,East,High,Packaging,Warehouse,20-01-2025 16:00,3,Delayed,0,None,7,5,Manual
+ORD0021,Retail,East,High,Dispatched,Logistics,20-01-2025 19:00,8,Completed,0,None,7,3,Online
+ORD0022,Corporate,South,Medium,Order Received,Sales,03-01-2025 00:00,8,Completed,0,None,9,3,Online
+ORD0022,Corporate,South,Medium,Processing,Operations,03-01-2025 08:00,8,Delayed,1,Resource Shortage,10,2,Manual
+ORD0022,Corporate,South,Medium,Quality Check,QA,03-01-2025 16:00,5,Completed,0,None,7,5,Online
+ORD0022,Corporate,South,Medium,Packaging,Warehouse,03-01-2025 21:00,9,Delayed,1,System Delay,6,4,Manual
+ORD0022,Corporate,South,Medium,Dispatched,Logistics,04-01-2025 06:00,9,Delayed,1,Transport Delay,10,4,Online
+ORD0023,Retail,West,Medium,Order Received,Sales,03-01-2025 00:00,4,Completed,0,None,8,4,Manual
+ORD0023,Retail,West,Medium,Processing,Operations,03-01-2025 04:00,7,Delayed,1,None,8,3,Manual
+ORD0023,Retail,West,Medium,Quality Check,QA,03-01-2025 11:00,5,Completed,0,None,6,1,Online
+ORD0023,Retail,West,Medium,Packaging,Warehouse,03-01-2025 16:00,6,Completed,0,None,5,2,Online
+ORD0023,Retail,West,Medium,Dispatched,Logistics,03-01-2025 22:00,8,Completed,0,None,7,1,Online
+ORD0024,Corporate,South,High,Order Received,Sales,10-01-2025 00:00,5,Completed,0,None,5,3,Online
+ORD0024,Corporate,South,High,Processing,Operations,10-01-2025 05:00,1,Completed,0,None,5,4,Online
+ORD0024,Corporate,South,High,Quality Check,QA,10-01-2025 06:00,1,Completed,0,None,10,4,Manual
+ORD0024,Corporate,South,High,Packaging,Warehouse,10-01-2025 07:00,6,Completed,0,None,3,3,Manual
+ORD0024,Corporate,South,High,Dispatched,Logistics,10-01-2025 13:00,2,Delayed,0,None,9,4,Online
+ORD0025,Retail,South,Low,Order Received,Sales,19-01-2025 00:00,3,Delayed,0,None,7,1,Online
+ORD0025,Retail,South,Low,Processing,Operations,19-01-2025 03:00,2,Completed,0,None,9,5,Online
+ORD0025,Retail,South,Low,Quality Check,QA,19-01-2025 05:00,9,Completed,0,None,10,3,Manual
+ORD0025,Retail,South,Low,Packaging,Warehouse,19-01-2025 14:00,5,Completed,0,None,3,5,Online
+ORD0025,Retail,South,Low,Dispatched,Logistics,19-01-2025 19:00,4,Completed,0,None,7,1,Online
+ORD0026,Retail,South,High,Order Received,Sales,08-01-2025 00:00,1,Completed,0,None,10,3,Online
+ORD0026,Retail,South,High,Processing,Operations,08-01-2025 01:00,4,Completed,0,None,7,4,Online
+ORD0026,Retail,South,High,Quality Check,QA,08-01-2025 05:00,4,Delayed,0,None,6,4,Online
+ORD0026,Retail,South,High,Packaging,Warehouse,08-01-2025 09:00,9,Completed,0,None,5,3,Online
+ORD0026,Retail,South,High,Dispatched,Logistics,08-01-2025 18:00,2,Completed,0,None,7,5,Manual
+ORD0027,Corporate,East,High,Order Received,Sales,15-01-2025 00:00,7,Delayed,1,None,10,4,Online
+ORD0027,Corporate,East,High,Processing,Operations,15-01-2025 07:00,10,Completed,0,None,9,3,Manual
+ORD0027,Corporate,East,High,Quality Check,QA,15-01-2025 17:00,1,Completed,0,None,3,3,Online
+ORD0027,Corporate,East,High,Packaging,Warehouse,15-01-2025 18:00,3,Completed,0,None,10,3,Online
+ORD0027,Corporate,East,High,Dispatched,Logistics,15-01-2025 21:00,10,Completed,0,None,10,1,Manual
+ORD0028,Corporate,East,Medium,Order Received,Sales,12-01-2025 00:00,2,Delayed,0,None,8,4,Manual
+ORD0028,Corporate,East,Medium,Processing,Operations,12-01-2025 02:00,5,Completed,0,None,9,5,Online
+ORD0028,Corporate,East,Medium,Quality Check,QA,12-01-2025 07:00,8,Completed,0,None,7,3,Online
+ORD0028,Corporate,East,Medium,Packaging,Warehouse,12-01-2025 15:00,7,Delayed,1,System Delay,10,4,Online
+ORD0028,Corporate,East,Medium,Dispatched,Logistics,12-01-2025 22:00,4,Completed,0,None,10,4,Online
+ORD0029,Retail,East,Medium,Order Received,Sales,07-01-2025 00:00,8,Delayed,1,Transport Delay,4,1,Online
+ORD0029,Retail,East,Medium,Processing,Operations,07-01-2025 08:00,3,Completed,0,None,3,5,Manual
+ORD0029,Retail,East,Medium,Quality Check,QA,07-01-2025 11:00,2,Completed,0,None,4,4,Online
+ORD0029,Retail,East,Medium,Packaging,Warehouse,07-01-2025 13:00,3,Completed,0,None,7,5,Manual
+ORD0029,Retail,East,Medium,Dispatched,Logistics,07-01-2025 16:00,7,Delayed,1,Transport Delay,6,4,Online
+ORD0030,Retail,North,High,Order Received,Sales,13-01-2025 00:00,5,Delayed,0,None,9,3,Manual
+ORD0030,Retail,North,High,Processing,Operations,13-01-2025 05:00,1,Completed,0,None,7,5,Manual
+ORD0030,Retail,North,High,Quality Check,QA,13-01-2025 06:00,3,Completed,0,None,10,3,Manual
+ORD0030,Retail,North,High,Packaging,Warehouse,13-01-2025 09:00,9,Delayed,1,Transport Delay,10,3,Online
+ORD0030,Retail,North,High,Dispatched,Logistics,13-01-2025 18:00,4,Completed,0,None,6,4,Online

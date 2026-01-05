@@ -1,0 +1,21 @@
+Delay_Reason,Root_Cause,Recommended_Action,Owner,Expected_Impact
+System Delay,System downtime,Optimize system performance,IT,Reduce processing delays
+System Delay,Server overload,Upgrade server capacity,IT,Improve response time
+System Delay,Application bugs,Fix critical bugs,IT,Stabilize operations
+System Delay,Network latency,Improve network infrastructure,IT,Faster transactions
+Resource Shortage,Insufficient staff,Hire temporary workforce,Operations,Reduce backlog
+Resource Shortage,Skill gap,Conduct training programs,HR,Improve efficiency
+Resource Shortage,Poor shift planning,Optimize shift schedules,Operations,Balanced workload
+Resource Shortage,High attrition,Employee retention plan,HR,Sustain capacity
+Transport Delay,Poor route planning,Optimize delivery routes,Logistics,Faster delivery
+Transport Delay,Vehicle breakdown,Preventive vehicle maintenance,Logistics,Reduce transit delays
+Transport Delay,Third-party delays,Review vendor SLA,Logistics,Improve reliability
+Transport Delay,Traffic congestion,Dynamic dispatch planning,Logistics,Better on-time rate
+Quality Issue,Rework required,Introduce pre-QC checklist,QA,Reduce reprocessing
+Quality Issue,Defective materials,Improve vendor quality checks,QA,Higher quality output
+Quality Issue,Process inconsistency,Standardize procedures,Operations,Consistent quality
+Quality Issue,Manual errors,Automation of checks,QA,Lower error rate
+None,No delays identified,Monitor performance,Operations,Sustain SLA
+None,Process stable,Continuous improvement review,Operations,Maintain efficiency
+None,Low volume impact,Periodic audit,Operations,Prevent future risks
+None,Seasonal stability,Capacity planning review,Operations,Preparedness
