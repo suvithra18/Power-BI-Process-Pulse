@@ -168,4 +168,18 @@ This project demonstrates:
 ---
 
 ## 📷 Dashboard Screenshots
+<p align="center">
+  <img src="screenshot/home.png" width="45%">
+  <img src="screenshot/executive.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshot/process_flow.png" width="45%">
+  <img src="screenshot/department.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshot/SLA.png" width="45%">
+  <img src="screenshot/operational.png" width="45%">
+</p>
 
