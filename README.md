@@ -151,22 +151,6 @@ The dashboard uses simulated operational workflow data including:
 
 ---
 
-## 💼 Portfolio Highlights
-
-This project demonstrates:
-
-- Operations Analytics
-- SLA Monitoring & Optimization
-- Advanced DAX Measures
-- Many-to-Many Data Modeling
-- What-If Analysis
-- Interactive Dashboard Design
-- KPI Development
-- Business Storytelling
-- Process Intelligence Reporting
-
----
-
 ## 📷 Dashboard Screenshots
 <p align="center">
   <img src="screenshot/home.png" width="45%">
